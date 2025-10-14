@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Us | TechGadgets</title>
+    <style>
+        /* Reset some default styles */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body, html {
+            height: 100%;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            color: white;
+            position: relative;
+            overflow: hidden;
+        }
+
+        /* Background video */
+        #bg-video {
+            position: fixed;
+            top: 0;
+            left: 0;
+            min-width: 100%;
+            min-height: 100%;
+            object-fit: cover;
+            z-index: -1;
+            filter: brightness(50%);
+        }
+
+        /* Overlay container */
+        .content {
+            position: relative;
+            z-index: 2;
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 100px 20px;
+            text-align: center;
+        }
+
+        h1 {
+            font-size: 3rem;
+            margin-bottom: 20px;
+            color: #00ffcc;
+        }
+
+        p {
+            font-size: 1.2rem;
+            line-height: 1.7;
+            background: rgba(0, 0, 0, 0.5);
+            padding: 20px;
+            border-radius: 10px;
+        }
+
+        /* Responsive adjustments */
+        @media (max-width: 768px) {
+            h1 {
+                font-size: 2.2rem;
+            }
+
+            p {
+                font-size: 1rem;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Background video -->
+    <video autoplay muted loop id="bg-video">
+        <source src="istockphoto-2158370636-640_adpp_is.mp4" type="video/mp4">
+        Your browser does not support HTML5 video.
+    </video>
+
+    <!-- Main Content -->
+    <div class="content">
+        <h1>About TechGadgets</h1>
+        <p>
+            At TechGadgets, we're passionate about bringing the future to your fingertips. 
+            From cutting-edge smart devices to must-have accessories, we carefully curate tech that enhances your lifestyle. 
+            Our mission is simple: connect you with gadgets that are smart, stylish, and seamlessly integrated into everyday life.
+        </p>
+        <br>
+        <p>
+            Whether you're a tech enthusiast or just looking for the next cool thing, TechGadgets is your go-to destination for innovation and inspiration. 
+            Join us on our journey to explore the future, one gadget at a time.
+        </p>
+    </div>
+
+</body>
+</html>
